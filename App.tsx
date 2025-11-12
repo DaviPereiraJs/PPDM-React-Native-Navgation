@@ -4,6 +4,8 @@ import * as React from "react";
 import Home from "./Home";
 import Settings from "../router-app/Settings";
 import { RootStackParamList } from "./router";
+import Details from "./Detalis";
+
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
 
@@ -13,6 +15,7 @@ export default function App() {
       <Stack.Navigator initialRouteName="Home">
         <Stack.Screen name="Home" component={Home} />
         <Stack.Screen name="Settings" component={Settings} />
+        <Stack.Screen name="Detalis" component={Details} />
       </Stack.Navigator>
     </NavigationContainer>
   );

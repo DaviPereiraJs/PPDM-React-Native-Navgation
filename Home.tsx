@@ -12,6 +12,9 @@ export default function Home({ navigation }: Props) {
       <StatusBar barStyle="dark-content" />
       <Text>Tela Home</Text>
       <Button title="Ir para Settings" onPress={() => navigation.navigate("Settings")} />
+        <Button title="Primeiro Item" onPress={() => navigation.navigate("Detalis", { title: "Primeiro Item"})} />
+          <Button title="Segundo Item" onPress={() => navigation.navigate("Detalis", { title: "Segundo Item"})} />
+            <Button title="Terceiro Item" onPress={() => navigation.navigate("Detalis", { title: "Terceiro Item"})} />
     </View>
   );
 }
